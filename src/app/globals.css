@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --paper: #f1f2ee;
+  --paper-raised: #ffffff;
+  --ink: #14171a;
+  --ink-soft: #4b5049;
+  --line: #d7d9d0;
+  --accent: #1f6f5c;
+  --accent-soft: #dceae2;
+  --accent-ink: #16493c;
+  --amber: #97650e;
+  --amber-soft: #f3e7ce;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --paper: #121513;
+    --paper-raised: #181c19;
+    --ink: #e7e9e2;
+    --ink-soft: #a3a99c;
+    --line: #2a2e29;
+    --accent: #4fb89b;
+    --accent-soft: #16302a;
+    --accent-ink: #beebdc;
+    --amber: #d9a44e;
+    --amber-soft: #2e2415;
   }
 }
 
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Consolas, monospace;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
 }
