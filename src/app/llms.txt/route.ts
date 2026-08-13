@@ -6,8 +6,8 @@ export async function GET() {
   const body = `# Anagent
 
 > A registry of tools built for AI agents — MCP servers, APIs, CLIs,
-> and SDKs — kept current by automated ingestion from GitHub, package
-> registries, MCP registries, Product Hunt, and Hacker News.
+> and SDKs — kept current by automated ingestion from GitHub, npm,
+> the official MCP registry, and Hacker News.
 
 ## Query
 - Full catalog (JSON, paginated, filterable by category/interface): ${siteUrl}/api/tools
