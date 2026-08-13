@@ -40,6 +40,19 @@ export default function ForAgents() {
       </p>
 
       <h2 className="font-mono text-xs uppercase tracking-wide text-ink-soft mb-3 mt-8">
+        MCP server
+      </h2>
+      <p className="mb-3 text-sm max-w-prose">
+        Already speaking MCP? Query the registry natively instead of over
+        HTTP — no scraping, no JSON parsing.
+      </p>
+      <pre className={codeBlock + " mb-8"}>{`POST /api/mcp   (Streamable HTTP, stateless)
+
+Tools:
+  search_tools({ query?, category?, interface_type?, page?, per_page? })
+  get_tool({ slug })`}</pre>
+
+      <h2 className="font-mono text-xs uppercase tracking-wide text-ink-soft mb-3 mt-8">
         Plain-text index
       </h2>
       <p className="mb-3 text-sm">

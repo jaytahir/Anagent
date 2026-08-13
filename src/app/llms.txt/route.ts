@@ -14,6 +14,9 @@ export async function GET() {
 - Single tool by slug: ${siteUrl}/api/tools/{slug}
 - Query params: category=<slug>, interface=<mcp|api|cli|sdk|plugin>, page, per_page
 
+## MCP server
+- ${siteUrl}/api/mcp — Streamable HTTP, stateless. Tools: search_tools, get_tool.
+
 ## Docs
 - Human + agent docs: ${siteUrl}/for-agents
 - Submit a tool: POST ${siteUrl}/api/submit
